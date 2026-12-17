@@ -1,0 +1,8 @@
+﻿Name,Quantity,Component
+"1","1"," Breadboard Small"
+"U1","1"," Arduino Uno R3"
+"M1, M2, M3, M4","4"," DC Motor"
+"BAT1","1"," 9V Battery"
+"SERVO1","1","Positional Micro Servo"
+"U2","1"," H-bridge Motor Driver"
+"DIST1","1"," Ultrasonic Distance Sensor (4-pin)"
